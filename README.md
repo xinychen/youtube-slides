@@ -22,6 +22,18 @@
 
 <br>
 
+**Foundations of Mathematical Optimization**
+
+- 🦉 [[YouTube](https://youtu.be/R-QezTeq-j8)] [[Slides](https://xinychen.github.io/youtube/sdcone.pdf)] Positive Semidefinite Cone
+
+<p align = "center">
+<img align = "middle" src = "https://github.com/xinychen/youtube-slides/blob/main/graphics/sdcone.png" width = "400" />
+</p>
+
+<p align = "center"> <a href="https://youtu.be/R-QezTeq-j8">Geometry of positive semidefinite cone</a>.</p>
+
+<br>
+
 **Gradient Methods**
 
 - 🦉 [[YouTube](https://youtu.be/KmPgR3Ns0aI)] [[Slides](https://xinychen.github.io/youtube/congrad.pdf)] Conjugate Gradient Method
